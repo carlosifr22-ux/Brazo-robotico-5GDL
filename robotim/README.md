@@ -2,7 +2,7 @@
 
 Brazo de 6 GDL con ESP32: cinemática directa e inversa, puntos, secuencias y conexión por USB.
 
-## Instalar y abrir (CachyOS)
+## Instalar y abrir
 
     sudo pacman -S python-pyside6 python-pyserial python-sympy python-pytest
     cd robotim
